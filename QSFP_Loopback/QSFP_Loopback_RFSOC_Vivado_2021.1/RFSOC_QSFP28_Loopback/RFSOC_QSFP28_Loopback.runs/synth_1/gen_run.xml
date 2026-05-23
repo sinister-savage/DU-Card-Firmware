@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xczu48dr-ffvg1517-2-e" LaunchTime="1774952855">
+  <File Type="PA-TCL" Name="aurora_64b66b_0_exdes.tcl"/>
+  <File Type="REPORTS-TCL" Name="aurora_64b66b_0_exdes_reports.tcl"/>
+  <File Type="RDS-RDS" Name="aurora_64b66b_0_exdes.vds"/>
+  <File Type="RDS-UTIL" Name="aurora_64b66b_0_exdes_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="aurora_64b66b_0_exdes_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="aurora_64b66b_0_exdes.dcp"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0.xci">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../crosser_ibarelyknower_qsfp/RFSOC_loopback/RFSOC_loopback.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0.xci"/>
+        <Attr Name="ImportTime" Val="1771410779"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_cdc_sync_exdes.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/imports/aurora_64b66b_0_cdc_sync_exdes.v"/>
+        <Attr Name="ImportTime" Val="1771410887"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/axis_counter_src.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/new/axis_counter_src.v"/>
+        <Attr Name="ImportTime" Val="1774951803"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_exdes.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/imports/aurora_64b66b_0_exdes.v"/>
+        <Attr Name="ImportTime" Val="1774952548"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/axis_frame_check.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/new/axis_frame_check.v"/>
+        <Attr Name="ImportTime" Val="1774613021"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/axis_frame_gen.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/new/axis_frame_gen.v"/>
+        <Attr Name="ImportTime" Val="1774430322"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_frame_check.v">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_check.v"/>
+        <Attr Name="ImportTime" Val="1774428805"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_frame_gen.v">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_gen.v"/>
+        <Attr Name="ImportTime" Val="1771410887"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="aurora_64b66b_0_exdes"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/imports/aurora_64b66b_0_exdes.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../RFSOC_QSFP_LOOPBACK_FINAL/aurora_64b66b_0_ex/imports/aurora_64b66b_0_exdes.xdc"/>
+        <Attr Name="ImportTime" Val="1774952077"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2021"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="ila_0"/>
+</GenRun>

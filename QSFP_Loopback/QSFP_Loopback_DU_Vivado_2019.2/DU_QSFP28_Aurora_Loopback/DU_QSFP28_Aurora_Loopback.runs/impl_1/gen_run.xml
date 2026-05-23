@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xczu21dr-ffvd1156-2-e" LaunchTime="1773833053">
+  <File Type="BITSTR-BMM" Name="aurora_64b66b_0_exdes_bd.bmm"/>
+  <File Type="ROUTE-PWR" Name="aurora_64b66b_0_exdes_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="aurora_64b66b_0_exdes.tcl"/>
+  <File Type="OPT-DCP" Name="aurora_64b66b_0_exdes_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="aurora_64b66b_0_exdes_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="aurora_64b66b_0_exdes_reports.tcl"/>
+  <File Type="OPT-DRC" Name="aurora_64b66b_0_exdes_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="aurora_64b66b_0_exdes.hwdef"/>
+  <File Type="PWROPT-DCP" Name="aurora_64b66b_0_exdes_pwropt.dcp"/>
+  <File Type="PLACE-DCP" Name="aurora_64b66b_0_exdes_placed.dcp"/>
+  <File Type="PLACE-IO" Name="aurora_64b66b_0_exdes_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="aurora_64b66b_0_exdes_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="aurora_64b66b_0_exdes_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="aurora_64b66b_0_exdes_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="aurora_64b66b_0_exdes_incremental_reuse_pre_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="aurora_64b66b_0_exdes_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="aurora_64b66b_0_exdes.bin"/>
+  <File Type="PHYSOPT-DCP" Name="aurora_64b66b_0_exdes_physopt.dcp"/>
+  <File Type="BITSTR-MSK" Name="aurora_64b66b_0_exdes.msk"/>
+  <File Type="ROUTE-ERROR-DCP" Name="aurora_64b66b_0_exdes_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="aurora_64b66b_0_exdes_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="aurora_64b66b_0_exdes_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="aurora_64b66b_0_exdes_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="aurora_64b66b_0_exdes_drc_routed.pb"/>
+  <File Type="BITSTR-LTX" Name="aurora_64b66b_0_exdes.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="aurora_64b66b_0_exdes_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="aurora_64b66b_0_exdes.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="aurora_64b66b_0_exdes_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="aurora_64b66b_0_exdes_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="aurora_64b66b_0_exdes.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="aurora_64b66b_0_exdes_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="aurora_64b66b_0_exdes_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="aurora_64b66b_0_exdes_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="aurora_64b66b_0_exdes_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="aurora_64b66b_0_exdes_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="aurora_64b66b_0_exdes_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="aurora_64b66b_0_exdes_timing_summary_routed.rpx"/>
+  <File Type="RDI-RDI" Name="aurora_64b66b_0_exdes.vdi"/>
+  <File Type="ROUTE-CLK" Name="aurora_64b66b_0_exdes_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="aurora_64b66b_0_exdes_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="aurora_64b66b_0_exdes_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="aurora_64b66b_0_exdes_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="aurora_64b66b_0_exdes_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="aurora_64b66b_0_exdes_postroute_physopt_bb.dcp"/>
+  <File Type="BG-BIT" Name="aurora_64b66b_0_exdes.bit"/>
+  <File Type="BITSTR-RBT" Name="aurora_64b66b_0_exdes.rbt"/>
+  <File Type="BITSTR-NKY" Name="aurora_64b66b_0_exdes.nky"/>
+  <File Type="PDI-FILE" Name="aurora_64b66b_0_exdes.pdi"/>
+  <File Type="RCFI_FILE" Name="aurora_64b66b_0_exdes.rcfi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="CFI_FILE" Name="aurora_64b66b_0_exdes.cfi"/>
+  <File Type="RNPI_FILE" Name="aurora_64b66b_0_exdes.rnpi"/>
+  <File Type="NPI_FILE" Name="aurora_64b66b_0_exdes.npi"/>
+  <File Type="RBD_FILE" Name="aurora_64b66b_0_exdes.rbd"/>
+  <File Type="BG-BGN" Name="aurora_64b66b_0_exdes.bgn"/>
+  <File Type="BG-DRC" Name="aurora_64b66b_0_exdes.drc"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_cdc_sync_exdes.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_cdc_sync_exdes.v"/>
+        <Attr Name="ImportTime" Val="1771496145"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_frame_check.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_check.v"/>
+        <Attr Name="ImportTime" Val="1771496145"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_frame_gen.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_gen.v"/>
+        <Attr Name="ImportTime" Val="1771496145"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/imports/aurora_64b66b_0_exdes.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_exdes.v"/>
+        <Attr Name="ImportTime" Val="1771497896"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="aurora_64b66b_0_exdes"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/imports/aurora_64b66b_0_exdes.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_exdes.xdc"/>
+        <Attr Name="ImportTime" Val="1773833052"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2019"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design" EnableStepBool="1"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="ila_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="aurora_64b66b_0"/>
+</GenRun>

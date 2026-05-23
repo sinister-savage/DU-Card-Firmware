@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="aurora_64b66b_0_TB_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="aurora_64b66b_0_TB" />
+            <top_module name="glbl" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 us"></ZoomStartTime>
+      <ZoomEndTime time="33.000000001 us"></ZoomEndTime>
+      <Cursor1Time time="15.491289877 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="256"></NameColumnWidth>
+      <ValueColumnWidth column_width="112"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="56" />
+   <wvobject fp_name="/aurora_64b66b_0_TB/reference_clk_1_n_r" type="logic">
+      <obj_property name="ElementShortName">reference_clk_1_n_r</obj_property>
+      <obj_property name="ObjectShortName">reference_clk_1_n_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/reference_clk_2_n_r" type="logic">
+      <obj_property name="ElementShortName">reference_clk_2_n_r</obj_property>
+      <obj_property name="ObjectShortName">reference_clk_2_n_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_1_n_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_1_n_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_1_n_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_2_n_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_2_n_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_2_n_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_1_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_1_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_1_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_2_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_2_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_2_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_1" type="logic">
+      <obj_property name="ElementShortName">init_clk_1</obj_property>
+      <obj_property name="ObjectShortName">init_clk_1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_2" type="logic">
+      <obj_property name="ElementShortName">init_clk_2</obj_property>
+      <obj_property name="ObjectShortName">init_clk_2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/gsr_r" type="logic">
+      <obj_property name="ElementShortName">gsr_r</obj_property>
+      <obj_property name="ObjectShortName">gsr_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/gts_r" type="logic">
+      <obj_property name="ElementShortName">gts_r</obj_property>
+      <obj_property name="ObjectShortName">gts_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/reset_i" type="logic">
+      <obj_property name="ElementShortName">reset_i</obj_property>
+      <obj_property name="ObjectShortName">reset_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/pma_init_r" type="logic">
+      <obj_property name="ElementShortName">pma_init_r</obj_property>
+      <obj_property name="ObjectShortName">pma_init_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/gsr_done" type="logic">
+      <obj_property name="ElementShortName">gsr_done</obj_property>
+      <obj_property name="ObjectShortName">gsr_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/reference_clk_2_p_r" type="logic">
+      <obj_property name="ElementShortName">reference_clk_2_p_r</obj_property>
+      <obj_property name="ObjectShortName">reference_clk_2_p_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_1_p_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_1_p_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_1_p_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/init_clk_2_p_r" type="logic">
+      <obj_property name="ElementShortName">init_clk_2_p_r</obj_property>
+      <obj_property name="ObjectShortName">init_clk_2_p_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/hard_err_1_i" type="logic">
+      <obj_property name="ElementShortName">hard_err_1_i</obj_property>
+      <obj_property name="ObjectShortName">hard_err_1_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/soft_err_1_i" type="logic">
+      <obj_property name="ElementShortName">soft_err_1_i</obj_property>
+      <obj_property name="ObjectShortName">soft_err_1_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/channel_up_1_i" type="logic">
+      <obj_property name="ElementShortName">channel_up_1_i</obj_property>
+      <obj_property name="ObjectShortName">channel_up_1_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/lane_up_1_i" type="array">
+      <obj_property name="ElementShortName">lane_up_1_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">lane_up_1_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/rxp_1_i" type="array">
+      <obj_property name="ElementShortName">rxp_1_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">rxp_1_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/rxn_1_i" type="array">
+      <obj_property name="ElementShortName">rxn_1_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">rxn_1_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/txp_1_i" type="array">
+      <obj_property name="ElementShortName">txp_1_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">txp_1_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/txn_1_i" type="array">
+      <obj_property name="ElementShortName">txn_1_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">txn_1_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/data_err_count_1_o" type="array">
+      <obj_property name="ElementShortName">data_err_count_1_o[0:7]</obj_property>
+      <obj_property name="ObjectShortName">data_err_count_1_o[0:7]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/hard_err_2_i" type="logic">
+      <obj_property name="ElementShortName">hard_err_2_i</obj_property>
+      <obj_property name="ObjectShortName">hard_err_2_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/soft_err_2_i" type="logic">
+      <obj_property name="ElementShortName">soft_err_2_i</obj_property>
+      <obj_property name="ObjectShortName">soft_err_2_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/channel_up_2_i" type="logic">
+      <obj_property name="ElementShortName">channel_up_2_i</obj_property>
+      <obj_property name="ObjectShortName">channel_up_2_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/lane_up_2_i" type="array">
+      <obj_property name="ElementShortName">lane_up_2_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">lane_up_2_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/rxp_2_i" type="array">
+      <obj_property name="ElementShortName">rxp_2_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">rxp_2_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/rxn_2_i" type="array">
+      <obj_property name="ElementShortName">rxn_2_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">rxn_2_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/txp_2_i" type="array">
+      <obj_property name="ElementShortName">txp_2_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">txp_2_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/txn_2_i" type="array">
+      <obj_property name="ElementShortName">txn_2_i[0:3]</obj_property>
+      <obj_property name="ObjectShortName">txn_2_i[0:3]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/data_err_count_2_o" type="array">
+      <obj_property name="ElementShortName">data_err_count_2_o[0:7]</obj_property>
+      <obj_property name="ObjectShortName">data_err_count_2_o[0:7]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/flag_rxtvalid1" type="logic">
+      <obj_property name="ElementShortName">flag_rxtvalid1</obj_property>
+      <obj_property name="ObjectShortName">flag_rxtvalid1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/flag_rxtvalid2" type="logic">
+      <obj_property name="ElementShortName">flag_rxtvalid2</obj_property>
+      <obj_property name="ObjectShortName">flag_rxtvalid2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/channel_up1" type="logic">
+      <obj_property name="ElementShortName">channel_up1</obj_property>
+      <obj_property name="ObjectShortName">channel_up1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/channel_up2" type="logic">
+      <obj_property name="ElementShortName">channel_up2</obj_property>
+      <obj_property name="ObjectShortName">channel_up2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/tied_to_ground_i" type="logic">
+      <obj_property name="ElementShortName">tied_to_ground_i</obj_property>
+      <obj_property name="ObjectShortName">tied_to_ground_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/TIME_UNIT" type="array">
+      <obj_property name="ElementShortName">TIME_UNIT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TIME_UNIT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/aurora_example_1_i/aurora_64b66b_0_block_i/user_clk_out" type="logic">
+      <obj_property name="ElementShortName">user_clk_out</obj_property>
+      <obj_property name="ObjectShortName">user_clk_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/USR_CLK_PCOUNT" type="array">
+      <obj_property name="ElementShortName">USR_CLK_PCOUNT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">USR_CLK_PCOUNT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/USER_CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">USER_CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">USER_CLK_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/aurora_example_1_i/\core_traffic.counter_src_i /M_TDATA" type="array">
+      <obj_property name="ElementShortName">M_TDATA[255:0]</obj_property>
+      <obj_property name="ObjectShortName">M_TDATA[255:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/SIM_MAX_TIME" type="array">
+      <obj_property name="ElementShortName">SIM_MAX_TIME[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SIM_MAX_TIME[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/HALF_SIM_MAX_TIME" type="array">
+      <obj_property name="ElementShortName">HALF_SIM_MAX_TIME[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HALF_SIM_MAX_TIME[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/CLK_WIZ_PERIOD" type="array">
+      <obj_property name="ElementShortName">CLK_WIZ_PERIOD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_WIZ_PERIOD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/CLOCKPERIOD_1" type="other">
+      <obj_property name="ElementShortName">CLOCKPERIOD_1</obj_property>
+      <obj_property name="ObjectShortName">CLOCKPERIOD_1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/CLOCKPERIOD_2" type="other">
+      <obj_property name="ElementShortName">CLOCKPERIOD_2</obj_property>
+      <obj_property name="ObjectShortName">CLOCKPERIOD_2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/INIT_CLOCKPERIOD_1" type="other">
+      <obj_property name="ElementShortName">INIT_CLOCKPERIOD_1</obj_property>
+      <obj_property name="ObjectShortName">INIT_CLOCKPERIOD_1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/INIT_CLOCKPERIOD_2" type="other">
+      <obj_property name="ElementShortName">INIT_CLOCKPERIOD_2</obj_property>
+      <obj_property name="ObjectShortName">INIT_CLOCKPERIOD_2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/aurora_example_1_i/\core_traffic.counter_src_i /tx_counter" type="array">
+      <obj_property name="ElementShortName">tx_counter[255:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_counter[255:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/reference_clk_1_p_r" type="logic">
+      <obj_property name="ElementShortName">reference_clk_1_p_r</obj_property>
+      <obj_property name="ObjectShortName">reference_clk_1_p_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/aurora_example_2_i/\core_traffic.counter_src_i /M_TDATA" type="array">
+      <obj_property name="ElementShortName">M_TDATA[255:0]</obj_property>
+      <obj_property name="ObjectShortName">M_TDATA[255:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/counter_error_led_1_o" type="logic">
+      <obj_property name="ElementShortName">counter_error_led_1_o</obj_property>
+      <obj_property name="ObjectShortName">counter_error_led_1_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aurora_64b66b_0_TB/counter_error_led_2_o" type="logic">
+      <obj_property name="ElementShortName">counter_error_led_2_o</obj_property>
+      <obj_property name="ObjectShortName">counter_error_led_2_o</obj_property>
+   </wvobject>
+</wave_config>

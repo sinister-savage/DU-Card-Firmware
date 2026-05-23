@@ -1,0 +1,125 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/ila_0/sim/ila_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_0/sim/gtwizard_ultrascale_v1_7_gtye4_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gtwizard_ultrascale_v1_7_7_gtye4_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_0/sim/aurora_64b66b_0_gt_gtye4_channel_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt_gtye4_channel_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_0/sim/aurora_64b66b_0_gt_gtwizard_gtye4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt_gtwizard_gtye4
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_0/sim/aurora_64b66b_0_gt_gtwizard_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt_gtwizard_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_0/sim/aurora_64b66b_0_gt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_1/sim/aurora_64b66b_0_fifo_gen_master.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_fifo_gen_master
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/ip_2/sim/aurora_64b66b_0_fifo_gen_slave.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_fifo_gen_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_aurora_lane.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_AURORA_LANE
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_support
+INFO: [VRFC 10-2458] undeclared symbol power_down_i, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support.v:342]
+INFO: [VRFC 10-2458] undeclared symbol gt_to_common_qpllreset_i, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support.v:402]
+INFO: [VRFC 10-2458] undeclared symbol bufg_gt_clr_out, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support.v:480]
+INFO: [VRFC 10-2458] undeclared symbol tx_lock, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support.v:496]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gtwizard_ultrascale_v1_7_gtye4_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gtwizard_ultrascale_v1_7_7_gtye4_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/aurora_64b66b_0_gt_gtye4_common_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt_gtye4_common_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_gt_common_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_gt_common_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_support_reset_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_SUPPORT_RESET_LOGIC
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_rst_sync_shared
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_ultrascale_tx_userclk.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_ultrascale_tx_userclk
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_clock_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CLOCK_MODULE
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/aurora_64b66b_0_axi_to_drp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_AXI_TO_DRP
+WARNING: [VRFC 10-3507] macro 'DLY' redefined [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/aurora_64b66b_0_axi_to_drp.v:74]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_multi_wrapper.v" into library xil_defaultlib
+WARNING: [VRFC 10-3507] macro 'DLY' redefined [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_multi_wrapper.v:63]
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_MULTI_GT
+INFO: [VRFC 10-2458] undeclared symbol userclk_tx_active_out, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_multi_wrapper.v:964]
+INFO: [VRFC 10-2458] undeclared symbol qpll1outclk_out, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_multi_wrapper.v:1010]
+INFO: [VRFC 10-2458] undeclared symbol qpll1outrefclk_out, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_multi_wrapper.v:1011]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_ultrascale_rx_userclk.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_ultrascale_rx_userclk
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_standard_cc_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_STANDARD_CC_MODULE
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_reset_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_RESET_LOGIC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_cdc_sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_cdc_sync
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_rst_sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_block_sync_sm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_BLOCK_SYNC_SM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_common_reset_cbcc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_common_reset_cbcc
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_common_logic_cbcc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_common_logic_cbcc
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_cbcc_gtx_6466.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CLOCK_CORRECTION_CHANNEL_BONDING
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CH_BOND_MASTER
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CH_BOND_SLAVE
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_channel_err_detect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CHANNEL_ERR_DETECT
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_channel_init_sm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CHANNEL_INIT_SM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_ch_bond_code_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_CHANNEL_BOND_GEN
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_64b66b_descrambler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_DESCRAMBLER_64B66B
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_err_detect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_ERR_DETECT
+INFO: [VRFC 10-2458] undeclared symbol soft_err_detect1, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_err_detect.v:131]
+INFO: [VRFC 10-2458] undeclared symbol soft_err_detect2, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_err_detect.v:136]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_global_logic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_GLOBAL_LOGIC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_polarity_check.v" into library xil_defaultlib
+WARNING: [VRFC 10-3507] macro 'DLY' redefined [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_polarity_check.v:74]
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_POLARITY_CHECK
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_WRAPPER
+WARNING: [VRFC 10-3507] macro 'DLY' redefined [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_wrapper.v:87]
+INFO: [VRFC 10-2458] undeclared symbol FSM_RESETDONE_i, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/example_design/gt/aurora_64b66b_0_wrapper.v:1103]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_lane_init_sm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_LANE_INIT_SM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_rx_ll_datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_RX_LL_DATAPATH
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_rx_ll.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_RX_LL
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_width_conversion.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_WIDTH_CONVERSION
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_64b66b_scrambler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_SCRAMBLER_64B66B
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_sym_dec.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_SYM_DEC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_sym_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_SYM_GEN
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_tx_ll_control_sm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_TX_LL_CONTROL_SM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_tx_ll_datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_TX_LL_DATAPATH
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0/src/aurora_64b66b_0_tx_ll.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_TX_LL
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.srcs/sources_1/ip/aurora_64b66b_0/aurora_64b66b_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_cdc_sync_exdes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_cdc_sync_exdes
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_rst_sync_exdes
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_exdes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_exdes
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_check.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_FRAME_CHECK
+INFO: [VRFC 10-2458] undeclared symbol resetUFC, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_check.v:152]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_FRAME_GEN
+INFO: [VRFC 10-2458] undeclared symbol resetUFC, assumed default net type wire [D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_frame_gen.v:157]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/imports/aurora_64b66b_0_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module aurora_64b66b_0_TB
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Prajwal_Vinay/crosser_ibarelyknower_qsfp/DU_QSFP_LOOPBACK/aurora_64b66b_0_ex/aurora_64b66b_0_ex.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

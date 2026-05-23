@@ -1,0 +1,396 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Thu Apr 23 16:28:44 2026
+# Process ID: 24632
+# Current directory: D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.runs/design_1_mock_pdcch_1_0_synth_1
+# Command line: vivado.exe -log design_1_mock_pdcch_1_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_mock_pdcch_1_0.tcl
+# Log file: D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.runs/design_1_mock_pdcch_1_0_synth_1/design_1_mock_pdcch_1_0.vds
+# Journal file: D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.runs/design_1_mock_pdcch_1_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source design_1_mock_pdcch_1_0.tcl -notrace
+Command: synth_design -top design_1_mock_pdcch_1_0 -part xczu21dr-ffvd1156-2-e -mode out_of_context
+Starting synth_design
+WARNING: [IP_Flow 19-3571] IP 'design_1_mock_pdcch_1_0' is restricted:
+* Module reference is stale and needs refreshing.
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu21dr'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu21dr'
+INFO: [Common 17-1540] The version limit for your license is '2023.06' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for any updates or new releases.
+INFO: [Device 21-403] Loading part xczu21dr-ffvd1156-2-e
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 12104 
+load diablo GTM unisim library
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1567.844 ; gain = 178.188
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_mock_pdcch_1_0' [d:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.srcs/sources_1/bd/design_1/ip/design_1_mock_pdcch_1_0/synth/design_1_mock_pdcch_1_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'mock_pdcch' [D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.srcs/sources_1/new/mock_pdcch_axis.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'mock_pdcch' (1#1) [D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.srcs/sources_1/new/mock_pdcch_axis.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_mock_pdcch_1_0' (2#1) [d:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.srcs/sources_1/bd/design_1/ip/design_1_mock_pdcch_1_0/synth/design_1_mock_pdcch_1_0.v:58]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1632.805 ; gain = 243.148
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1632.805 ; gain = 243.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1632.805 ; gain = 243.148
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1632.805 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1697.465 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.061 . Memory (MB): peak = 1720.277 ; gain = 22.812
+load diablo GTM unisim library
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1720.277 ; gain = 330.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu21dr-ffvd1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1720.277 ; gain = 330.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1720.277 ; gain = 330.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1720.277 ; gain = 330.621
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      7 Bit       Adders := 1     
++---Registers : 
+	              256 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    256 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module mock_pdcch 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      7 Bit       Adders := 1     
++---Registers : 
+	              256 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    256 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 4272 (col length:192)
+BRAMs: 2160 (col length: RAMB18 192 RAMB36 96)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[0]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[1]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[2]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[3]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[4]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[5]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[6]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[7]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[8]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[9]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[10]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[11]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[12]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[13]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[14]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[15]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[16]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[17]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[18]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[19]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[20]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[21]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[22]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[23]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[24]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[25]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[26]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[27]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[28]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[29]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[30]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[31]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[32]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[33]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[34]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[35]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[36]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[37]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[38]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[39]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[40]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[41]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[42]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[43]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[44]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[45]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[46]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[47]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[48]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[49]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[50]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[51]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[52]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[53]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[54]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[55]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[56]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[57]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[58]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[59]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[60]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[61]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[62]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[63]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[64]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[65]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[66]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[67]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[68]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[69]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[70]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[71]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[72]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[73]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[74]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[75]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[76]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[77]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[78]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[79]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[80]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[81]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[82]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[83]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[84]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[85]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[86]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[87]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[88]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[89]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[90]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[91]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[92]' (FDR) to 'inst/tdata_reg[252]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[93]' (FDR) to 'inst/tdata_reg[253]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[94]' (FDR) to 'inst/tdata_reg[254]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[95]' (FDR) to 'inst/tdata_reg[255]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[96]' (FDR) to 'inst/tdata_reg[248]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[97]' (FDR) to 'inst/tdata_reg[249]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[98]' (FDR) to 'inst/tdata_reg[250]'
+INFO: [Synth 8-3886] merging instance 'inst/tdata_reg[99]' (FDR) to 'inst/tdata_reg[251]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/tdata_reg[255] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1720.277 ; gain = 330.621
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2201.008 ; gain = 811.352
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2201.008 ; gain = 811.352
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2210.605 ; gain = 820.949
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     2|
+|2     |LUT2 |     3|
+|3     |LUT3 |     2|
+|4     |LUT4 |     1|
+|5     |LUT5 |     2|
+|6     |LUT6 |     2|
+|7     |FDRE |    16|
++------+-----+------+
+
+Report Instance Areas: 
++------+---------+-----------+------+
+|      |Instance |Module     |Cells |
++------+---------+-----------+------+
+|1     |top      |           |    28|
+|2     |  inst   |mock_pdcch |    28|
++------+---------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 2226.348 ; gain = 749.219
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2226.348 ; gain = 836.691
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2238.453 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2276.738 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+117 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:39 . Memory (MB): peak = 2276.738 ; gain = 1798.762
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2276.738 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.runs/design_1_mock_pdcch_1_0_synth_1/design_1_mock_pdcch_1_0.dcp' has been generated.
+WARNING: [Common 17-576] 'use_project_ipc' is deprecated. This option is deprecated and no longer used.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2276.738 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/Prajwal_Vinay/DU_toRFSOC_over_ethernet/DU_vivado_side/du_mock_pdcch_to_ddr/du_mock_pdcch_to_ddr.runs/design_1_mock_pdcch_1_0_synth_1/design_1_mock_pdcch_1_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_mock_pdcch_1_0_utilization_synth.rpt -pb design_1_mock_pdcch_1_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 23 16:29:27 2026...
